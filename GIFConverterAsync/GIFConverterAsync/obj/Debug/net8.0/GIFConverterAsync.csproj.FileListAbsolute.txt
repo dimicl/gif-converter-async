@@ -1,0 +1,17 @@
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\bin\Debug\net8.0\GIFConverterAsync.exe
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\bin\Debug\net8.0\GIFConverterAsync.deps.json
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\bin\Debug\net8.0\GIFConverterAsync.runtimeconfig.json
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\bin\Debug\net8.0\GIFConverterAsync.dll
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\bin\Debug\net8.0\GIFConverterAsync.pdb
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConverterAsync.csproj.AssemblyReference.cache
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConverterAsync.GeneratedMSBuildEditorConfig.editorconfig
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConverterAsync.AssemblyInfoInputs.cache
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConverterAsync.AssemblyInfo.cs
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConverterAsync.csproj.CoreCompileInputs.cache
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConve.8D8CB883.Up2Date
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConverterAsync.dll
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\refint\GIFConverterAsync.dll
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConverterAsync.pdb
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\GIFConverterAsync.genruntimeconfig.cache
+C:\FAKS\gif-converter-async\GIFConverterAsync\GIFConverterAsync\obj\Debug\net8.0\ref\GIFConverterAsync.dll

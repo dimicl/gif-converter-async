@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{195903B1-475F-4E49-BAE3-8B8E0FF15977}|GIFConverterAsync\\GIFConverterAsync.csproj|c:\\faks\\gif-converter-async\\gifconverterasync\\gifconverterasync\\cache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195903B1-475F-4E49-BAE3-8B8E0FF15977}|GIFConverterAsync\\GIFConverterAsync.csproj|solutionrelative:gifconverterasync\\cache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195903B1-475F-4E49-BAE3-8B8E0FF15977}|GIFConverterAsync\\GIFConverterAsync.csproj|c:\\faks\\gif-converter-async\\gifconverterasync\\gifconverterasync\\gifservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195903B1-475F-4E49-BAE3-8B8E0FF15977}|GIFConverterAsync\\GIFConverterAsync.csproj|solutionrelative:gifconverterasync\\gifservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195903B1-475F-4E49-BAE3-8B8E0FF15977}|GIFConverterAsync\\GIFConverterAsync.csproj|c:\\faks\\gif-converter-async\\gifconverterasync\\gifconverterasync\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195903B1-475F-4E49-BAE3-8B8E0FF15977}|GIFConverterAsync\\GIFConverterAsync.csproj|solutionrelative:gifconverterasync\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{195903B1-475F-4E49-BAE3-8B8E0FF15977}|GIFConverterAsync\\GIFConverterAsync.csproj|c:\\faks\\gif-converter-async\\gifconverterasync\\gifconverterasync\\webserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{195903B1-475F-4E49-BAE3-8B8E0FF15977}|GIFConverterAsync\\GIFConverterAsync.csproj|solutionrelative:gifconverterasync\\webserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GIFService.cs",
+              "DocumentMoniker": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\GIFConverterAsync\\GIFService.cs",
+              "RelativeDocumentMoniker": "GIFConverterAsync\\GIFService.cs",
+              "ToolTip": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\GIFConverterAsync\\GIFService.cs",
+              "RelativeToolTip": "GIFConverterAsync\\GIFService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:43:44.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebServer.cs",
+              "DocumentMoniker": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\GIFConverterAsync\\WebServer.cs",
+              "RelativeDocumentMoniker": "GIFConverterAsync\\WebServer.cs",
+              "ToolTip": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\GIFConverterAsync\\WebServer.cs",
+              "RelativeToolTip": "GIFConverterAsync\\WebServer.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAmwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:42:41.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cache.cs",
+              "DocumentMoniker": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\GIFConverterAsync\\Cache.cs",
+              "RelativeDocumentMoniker": "GIFConverterAsync\\Cache.cs",
+              "ToolTip": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\GIFConverterAsync\\Cache.cs",
+              "RelativeToolTip": "GIFConverterAsync\\Cache.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:42:15.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\GIFConverterAsync\\Program.cs",
+              "RelativeDocumentMoniker": "GIFConverterAsync\\Program.cs",
+              "ToolTip": "C:\\FAKS\\gif-converter-async\\GIFConverterAsync\\GIFConverterAsync\\Program.cs",
+              "RelativeToolTip": "GIFConverterAsync\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:41:24.752Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
